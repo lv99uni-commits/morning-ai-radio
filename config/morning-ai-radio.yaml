@@ -229,10 +229,10 @@ selection:
 # 6. 台本生成(LLM)
 # ------------------------------------------------------------
 script:
-  provider: anthropic         # 現在は anthropic のみ実装
-  model: claude-sonnet-5-5
-  temperature: 0.7            # ※Sonnet 5.5 は既定値以外を受け付けないため、APIには送らない(参考値)
-  max_output_tokens: 16000    # 8000だと思考分で台本が途中で切れる恐れがあるため増量
+  provider: google            # google(Gemini・無料枠あり) / anthropic(Claude・有料API)
+  model: gemini-3.8-flash     # 無料枠で使えるモデル。Claude にするなら provider: anthropic, model: claude-sonnet-5-5
+  temperature: 0.7            # 参考値(現在のモデルは既定値で十分なため API には送らない)
+  max_output_tokens: 16000    # 思考分を含むため多め
   format: dialogue            # dialogue(掛け合い) / monologue(1人語り)
   summarize_foreign_articles: true   # 英語記事は日本語で要約して紹介
   fact_check:
