@@ -25,7 +25,7 @@ program:
   title: "おはようAIラジオ"
   target_duration_min: 15     # 通勤時間に合わせて調整(片道の時間)
   tolerance_min: 2            # ±この範囲に収める
-  speaking_rate_cpm: 330      # 1分あたりの文字数目安(台本の長さ計算に使用)
+  speaking_rate_cpm: 380      # 1分あたりの文字数目安(台本の長さ計算に使用)。VOICEVOX 実測で約380字/分
 
   # 運転中に聞く前提の話し方ルール
   style:

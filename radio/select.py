@@ -146,5 +146,15 @@ def select(cfg: dict, articles: list[dict], n_items: int, use_llm: bool = True) 
         picked.append(c)
         per_topic[c["topic_id"]] = per_topic.get(c["topic_id"], 0) + 1
         per_src[c["source_id"]] = per_src.get(c["source_id"], 0) + 1
+    if len(picked) < n_items:
+        # 条件が厳しすぎて本数が足りない日は、最低スコアと媒体ごとの上限をゆるめて補充する
+        for c in sorted(cands, key=lambda x: -x["score"]):
+            if len(picked) >= n_items:
+                break
+            if c in picked or c["score"] <= 0 or per_topic.get(c["topic_id"], 0) >= div["max_items_per_topic"] + 1:
+                continue
+            picked.append(c)
+            per_topic[c["topic_id"]] = per_topic.get(c["topic_id"], 0) + 1
+        log.info("本数不足のため条件をゆるめて補充しました")
     log.info("候補 %d 件 → 選定 %d 件", len(cands), len(picked))
     return picked

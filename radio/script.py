@@ -2,11 +2,13 @@
 from __future__ import annotations
 
 import json
+import logging
 import re
 
 from . import llm
 from .config import program_segments
 
+log = logging.getLogger(__name__)
 WEEKDAYS_JA = "月火水木金土日"
 
 SCRIPT_SCHEMA = {
@@ -111,9 +113,39 @@ deep_dive は下の記事リストのスコア上位(番号の小さい順)か�
 def generate(cfg: dict, items: list[dict], recent_titles: list[str]) -> dict:
     system, user = build_prompt(cfg, items, recent_titles)
     script = llm.ask_json(cfg, system, user, SCRIPT_SCHEMA)
+    p = cfg["program"]
+    target_chars = float(p["target_duration_min"]) * int(p["speaking_rate_cpm"])
+    low = (float(p["target_duration_min"]) - float(p.get("tolerance_min", 2))) * int(p["speaking_rate_cpm"])
+    for _ in range(2):  # 短すぎたら肉付けを頼む(最大2回)
+        n = spoken_chars(script)
+        if n >= low:
+            break
+        log.info("台本が短いため加筆します: %d 文字 → 目標 %d 文字", n, target_chars)
+        script = expand(cfg, script, items, n, int(target_chars))
     if cfg["script"].get("fact_check", {}).get("enabled"):
         script = fact_check(cfg, script, items)
     return script
+
+
+def spoken_chars(script: dict) -> int:
+    return sum(len(ln["text"]) for s in script["segments"] for ln in s["lines"])
+
+
+def expand(cfg: dict, script: dict, items: list[dict], now: int, target: int) -> dict:
+    user = f"""次のラジオ台本は {now} 文字で、目標の約 {target} 文字に足りません。
+同じ構成・同じ話者・同じルールのまま、約 {target} 文字になるよう加筆してください。
+- 特に deep_dive と work_hint を厚くする(背景、なぜ重要か、リスナーの仕事でどう使えるか、聞き役の素朴な疑問)
+- 元記事に無い事実は足さない。推測は推測とわかる言い方で
+- 既存の良いセリフは残す
+台本全体を同じ形式で返してください。
+
+元記事:
+{_articles_block(items)}
+
+台本:
+{json.dumps(script, ensure_ascii=False)}
+"""
+    return llm.ask_json(cfg, "あなたはラジオ番組の放送作家です。", user, SCRIPT_SCHEMA)
 
 
 def fact_check(cfg: dict, script: dict, items: list[dict]) -> dict:
