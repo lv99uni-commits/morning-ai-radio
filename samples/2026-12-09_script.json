@@ -1,0 +1,78 @@
+{"segments": [
+{"id": "opening", "title": "オープニング", "lines": [
+ {"speaker": "main", "text": "おはようございます。12月9日、水曜日。おはようエーアイラジオ、メインのハルです。", "news_break_before": false},
+ {"speaker": "sub", "text": "おはようございます、ナツです。週の真ん中、今朝も安全運転でいきましょう。", "news_break_before": false},
+ {"speaker": "main", "text": "今日は、エーアイの道具を乗り換えても設定を持ち運べるようになるかもしれない話と、チョコレートの現場でエクセル作業をエーアイに任せた話を、じっくりお届けします。", "news_break_before": false}
+]},
+{"id": "headlines", "title": "今日のヘッドライン", "lines": [
+ {"speaker": "main", "text": "まずはヘッドラインです。", "news_break_before": false},
+ {"speaker": "main", "text": "一本目。オープンエーアイ、マイクロソフト、エヌビディア、ノーションの4社が、エーアイエージェント同士の相互運用を進める取り組みを立ち上げました。", "news_break_before": true},
+ {"speaker": "sub", "text": "エージェントっていうのは、指示すると自分で段取りして作業までしてくれるエーアイのことですね。", "news_break_before": false},
+ {"speaker": "main", "text": "そうです。ひとことで言うと、エーアイ同士で、あなたの仕事のやり方を共有できるようにしよう、という話です。あとで詳しく。", "news_break_before": false},
+ {"speaker": "main", "text": "次の話題です。ロッテのガーナチョコレートの現場で、目視やエクセルの作業をエーアイに置き換え、記事の見出しでは成果は社員50人分、と紹介されています。", "news_break_before": true},
+ {"speaker": "sub", "text": "50人分はすごい。これも後でじっくりですね。", "news_break_before": false},
+ {"speaker": "main", "text": "次の話題です。セールスフォースとオープンエーアイが、チャットジーピーティーフォースを発表しました。", "news_break_before": true},
+ {"speaker": "main", "text": "セールスフォースの画面を開かずに、エーアイエージェントに顧客の動きを聞いたり、見積もり作成を頼んだりできるそうです。提供時期は、記事にはまだ書かれていません。", "news_break_before": false},
+ {"speaker": "sub", "text": "ひとことで言うと、営業の管理ソフトに、話しかけるだけで仕事が進む時代が近づいている、ですね。", "news_break_before": false},
+ {"speaker": "main", "text": "次の話題です。忙しさで知られる徳島県庁で、職員がジェミニとパイソンを使って、自分たちで業務ツールを作り、現場が助かっているという記事です。", "news_break_before": true},
+ {"speaker": "sub", "text": "パイソンは、プログラミング言語の一つですね。エーアイに手伝ってもらえば、専門家でなくても小さな道具を作れる、ということでしょうか。", "news_break_before": false},
+ {"speaker": "main", "text": "そう読めます。ひとことで言うと、役所でも現場発のエーアイ活用が成果を出し始めた、というニュースです。", "news_break_before": false},
+ {"speaker": "main", "text": "ヘッドライン最後です。グーグルが、検索の中で画像を作ったり編集したりできる、新しい画像モデルのナノバナナスリーを発表しました。", "news_break_before": true},
+ {"speaker": "main", "text": "背景を透明にした画像も作れるとのことです。ひとことで言うと、検索窓がそのまま画像作りの道具にもなる、ということですね。", "news_break_before": false}
+]},
+{"id": "deep_dive", "title": "深掘り", "lines": [
+ {"speaker": "main", "text": "ここからは深掘りです。まずは、エーアイエージェントの相互運用の話から。", "news_break_before": true},
+ {"speaker": "sub", "text": "相互運用って、ちょっと難しい言葉ですよね。", "news_break_before": false},
+ {"speaker": "main", "text": "たとえるなら、スマホを別のメーカーに機種変更しても、連絡先や写真をそのまま引き継げる、そんなイメージです。", "news_break_before": false},
+ {"speaker": "sub", "text": "なるほど。今はエーアイを乗り換えると、また一から教え直しですもんね。", "news_break_before": false},
+ {"speaker": "main", "text": "そこなんです。今回の取り組みでは、共有するものとして大きく三つが挙げられています。", "news_break_before": false},
+ {"speaker": "main", "text": "一つ目が、複数のエージェントが一緒に参照できる知識の置き場所。二つ目が、一度作れば使い回せるスキルや指示。三つ目が、あるエージェントが作った資料を、別のエージェントでもそのまま使えること、です。", "news_break_before": false},
+ {"speaker": "sub", "text": "でも、全部筒抜けになるのは、ちょっと怖い気もします。", "news_break_before": false},
+ {"speaker": "main", "text": "そこも考えられていて、会話の履歴や記憶のような情報は、それぞれのサービスの中に非公開のまま置いておくことも想定している、とのことです。", "news_break_before": false},
+ {"speaker": "sub", "text": "土台になる仕組みは、何か新しく作るんですか。", "news_break_before": false},
+ {"speaker": "main", "text": "既にある標準を土台にするそうです。たとえば、アンソロピックが始めた、エーアイを外部のツールにつなぐ規格や、作業の手順をまとめたスキルの形式などです。", "news_break_before": false},
+ {"speaker": "sub", "text": "参加しているのは、その4社だけなんですか。", "news_break_before": false},
+ {"speaker": "main", "text": "発表の時点ではそうです。記事によると、アンソロピックやグーグルの名前はまだありません。また、具体的な開発計画や時期も示されていません。", "news_break_before": false},
+ {"speaker": "main", "text": "ここからは私の推測ですが、仕事で使うエーアイを一つに決めきれない会社にとっては、乗り換えの手間が減る方向に進むかもしれません。", "news_break_before": false},
+ {"speaker": "sub", "text": "ひとことで言うと、エーアイに教えた仕事のやり方を、引っ越し先にも持っていけるようにする約束、ですね。", "news_break_before": false},
+ {"speaker": "main", "text": "次の話題です。ガーナチョコレートの現場の話です。", "news_break_before": true},
+ {"speaker": "main", "text": "ロッテでは、カカオ豆の値上がりで値上げが避けられず、安く広く売る商売から、価値で選ばれるものづくりへの転換が求められていたそうです。", "news_break_before": false},
+ {"speaker": "sub", "text": "それで、どんな仕事が大変だったんですか。", "news_break_before": false},
+ {"speaker": "main", "text": "社内調査では、マーケティング部門の仕事時間のおよそ半分が、会議や資料作り、メール対応といった調整や報告に使われていたそうです。", "news_break_before": false},
+ {"speaker": "main", "text": "特に大変だったのが、パッケージの表示の確認。印刷用の原稿と表示の中身を紙に出して、二人一組で一文字ずつ突き合わせていたそうです。", "news_break_before": false},
+ {"speaker": "sub", "text": "うわあ、それは目が疲れそう。スケジュール管理も担当者ごとのエクセル頼み、なんて話もありそうですね。", "news_break_before": false},
+ {"speaker": "main", "text": "まさに記事でもそう書かれています。そこで、高度な判断がいらない作業はエーアイに任せられるのでは、と考えて、社内の情報システム部門と組んで開発を進めたそうです。", "news_break_before": false},
+ {"speaker": "main", "text": "見出しによると、短期間で社員が参加して自分たちで開発したことや、たくさんの表示項目の自動照合が紹介されていて、成果は社員50人分とされています。", "news_break_before": false},
+ {"speaker": "sub", "text": "専門の会社に丸投げじゃなくて、自分たちで作ったんですね。", "news_break_before": false},
+ {"speaker": "main", "text": "そこがポイントだと思います。ひとことで言うと、紙とエクセルで人が目で確かめていた作業を、エーアイの自動チェックに置き換えて大きな時間を生んだ、という事例です。", "news_break_before": false}
+]},
+{"id": "work_hint", "title": "仕事に効くヒント", "lines": [
+ {"speaker": "sub", "text": "ここからは、仕事に効くヒントのコーナーです。今日のニュース、積算のお仕事にはどう使えそうですか。", "news_break_before": false},
+ {"speaker": "main", "text": "ロッテの、一文字ずつ突き合わせる作業。積算でも、図面から拾った数量と、見積書の数量が合っているか確かめる作業がありますよね。", "news_break_before": false},
+ {"speaker": "sub", "text": "ありますね。数字を目で追って、合ってるかなって。", "news_break_before": false},
+ {"speaker": "main", "text": "今日のアイデアはこれです。数量の照合をエーアイに手伝ってもらう。", "news_break_before": false},
+ {"speaker": "main", "text": "やり方はシンプルです。拾い出しの一覧と見積書の明細を、それぞれエクセルから表のまま書き出して、エーアイに渡します。", "news_break_before": false},
+ {"speaker": "main", "text": "そして、品名ごとに数量と単位を突き合わせて、食い違っている行だけ一覧にして、とお願いするんです。", "news_break_before": false},
+ {"speaker": "sub", "text": "全部任せるんじゃなくて、怪しいところだけ教えてもらう、ということですね。", "news_break_before": false},
+ {"speaker": "main", "text": "そうです。最終判断は人がする。エーアイは見落とし防止の、もう一人の確認係です。", "news_break_before": false},
+ {"speaker": "main", "text": "慣れてきたら、そのお願いの文章をひな形として保存しておくと、毎回同じ品質でチェックできます。今日の相互運用の話が進めば、そのひな形を別のエーアイにも持っていけるかもしれません。", "news_break_before": false},
+ {"speaker": "sub", "text": "副業にもつながりそうですね。同じ悩みを持つ工務店さん向けに、チェックのひな形を作ってあげる、とか。", "news_break_before": false},
+ {"speaker": "main", "text": "いい視点です。ただ、お客さんの図面や金額を外部のエーアイに渡す時は、会社のルールを必ず確認してくださいね。", "news_break_before": false},
+ {"speaker": "sub", "text": "ひとことで言うと、目で突き合わせる作業こそ、エーアイの確認係の出番、ですね。", "news_break_before": false}
+]},
+{"id": "term_of_the_day", "title": "今日のエーアイ用語", "lines": [
+ {"speaker": "sub", "text": "今日のエーアイ用語です。ハルさん、今日の言葉は。", "news_break_before": false},
+ {"speaker": "main", "text": "エージェントスキル、です。今朝の相互運用のニュースにも出てきました。", "news_break_before": false},
+ {"speaker": "sub", "text": "スキル、技能ですか。", "news_break_before": false},
+ {"speaker": "main", "text": "たとえるなら、新人さんに渡す業務マニュアルです。この作業はこの順番で、この点に気をつけて、とまとめたもの。", "news_break_before": false},
+ {"speaker": "main", "text": "それをエーアイ向けにまとめておくと、エーアイが必要な時に読んで、その通りに作業してくれる。それがエージェントスキルです。", "news_break_before": false},
+ {"speaker": "sub", "text": "マニュアルを一度書けば、何度でも同じやり方で動いてくれるんですね。", "news_break_before": false},
+ {"speaker": "main", "text": "そうです。ひとことで言うと、エーアイ用の業務マニュアル、です。", "news_break_before": false}
+]},
+{"id": "closing", "title": "エンディング", "lines": [
+ {"speaker": "main", "text": "今日は、エーアイに教えたやり方を持ち運べるようにする動きと、目で確かめる作業をエーアイに任せた事例をお届けしました。", "news_break_before": false},
+ {"speaker": "sub", "text": "今日のひとことは、目で突き合わせる作業は、エーアイの確認係に。", "news_break_before": false},
+ {"speaker": "main", "text": "おはようエーアイラジオ、お相手はハルと、", "news_break_before": false},
+ {"speaker": "sub", "text": "ナツでした。運転に気をつけて、いってらっしゃい。", "news_break_before": false}
+]}
+]}

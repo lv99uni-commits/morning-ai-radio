@@ -1,0 +1,96 @@
+name: おはようAIラジオ(毎朝生成)
+
+on:
+  schedule:
+    # 平日 5:30 JST = 前日 20:30 UTC(日〜木)。GitHub の cron は混雑時に数十分遅れることがあります
+    - cron: "30 20 * * 0-4"
+  workflow_dispatch:
+    inputs:
+      profile:
+        description: "プロファイルを固定(空なら曜日で自動 / short など)"
+        required: false
+        default: ""
+      force:
+        description: "土日祝でも実行する"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: radio
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    services:
+      voicevox:
+        image: voicevox/voicevox_engine:cpu-latest
+        ports:
+          - 50021:50021
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 配信ブランチ(gh-pages)を site/ に取得
+        run: |
+          if git ls-remote --exit-code --heads origin gh-pages >/dev/null; then
+            git clone --depth 1 --branch gh-pages "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" site
+          else
+            mkdir site && cd site && git init -b gh-pages && git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          fi
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: 依存関係
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+          pip install -r requirements.txt
+          [ -f assets/chime.mp3 ] || ./scripts/make_assets.sh
+
+      - name: VOICEVOX の起動待ち
+        run: |
+          for i in $(seq 1 60); do curl -sf localhost:50021/version && exit 0; sleep 5; done
+          echo "VOICEVOX が起動しませんでした"; exit 1
+
+      - name: 番組を生成(失敗時は10分後に1回リトライ)
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          FEED_BASE_URL: ${{ vars.FEED_BASE_URL || format('https://{0}.github.io/{1}', github.repository_owner, github.event.repository.name) }}
+          TZ: Asia/Tokyo
+        run: |
+          ARGS=""
+          [ -n "${{ inputs.profile }}" ] && ARGS="$ARGS --profile ${{ inputs.profile }}"
+          [ "${{ inputs.force }}" = "true" ] && ARGS="$ARGS --force"
+          python -m radio.main $ARGS || { echo "リトライします"; sleep 600; python -m radio.main $ARGS; }
+
+      - name: 台本を保存(Actions の成果物)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: script-${{ github.run_id }}
+          path: output/*.txt
+          if-no-files-found: ignore
+          retention-days: 30
+
+      - name: 配信ファイルを gh-pages に反映
+        run: |
+          cd site
+          git config user.name "radio-bot"; git config user.email "radio-bot@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && { echo "変更なし"; exit 0; }
+          git commit -qm "episode $(date +%F)"
+          # 古い回の mp3 が履歴に溜まらないよう、gh-pages は常に1コミットに潰す
+          git checkout -q --orphan tmp && git commit -qm "episodes $(date +%F)" && git branch -D gh-pages 2>/dev/null; git branch -m gh-pages
+          git push -f origin gh-pages
+
+      - name: 放送履歴(同じ話題の繰り返し防止用)を保存
+        run: |
+          git config user.name "radio-bot"; git config user.email "radio-bot@users.noreply.github.com"
+          git add data/history.json 2>/dev/null || true
+          git diff --cached --quiet || { git commit -qm "history $(date +%F)"; git push; }

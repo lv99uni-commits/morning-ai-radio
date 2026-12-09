@@ -1,0 +1,368 @@
+# ============================================================
+#  朝の通勤用 AIニュースラジオ 設定ファイル
+#  morning-ai-radio.yaml
+# ------------------------------------------------------------
+#  ・毎朝自動で「ニュース収集 → 台本作成 → 音声化 → スマホ配信」
+#  ・興味分野の変更は主に [interests] を書き換えるだけでOK
+#  ・曜日ごとの番組の変化は [profiles] で上書き
+# ============================================================
+
+version: 1
+
+# ------------------------------------------------------------
+# 1. プロジェクト基本情報
+# ------------------------------------------------------------
+project:
+  name: morning-ai-radio
+  timezone: Asia/Tokyo
+  language: ja
+  active_profile: auto        # auto = 曜日に応じて profiles から自動選択 / 固定するなら profile 名
+
+# ------------------------------------------------------------
+# 2. 番組フォーマット
+# ------------------------------------------------------------
+program:
+  title: "おはようAIラジオ"
+  target_duration_min: 15     # 通勤時間に合わせて調整(片道の時間)
+  tolerance_min: 2            # ±この範囲に収める
+  speaking_rate_cpm: 330      # 1分あたりの文字数目安(台本の長さ計算に使用)
+
+  # 運転中に聞く前提の話し方ルール
+  style:
+    tone: "明るく落ち着いた朝のラジオ。専門用語はかみくだいて一言で補足"
+    listening_mode: car       # car = 画面を見ない前提(URL・表・数字の羅列を読まない)
+    rules:
+      - "URLや記号は読み上げない"
+      - "数字は1ニュースにつき2つまで。丸めた数字で話す"
+      - "英語の固有名詞はカタカナ読みに直す(glossary 参照)"
+      - "ニュースの区切りでは必ず『次の話題です』などの合図を入れる"
+      - "推測と事実をはっきり分けて話す"
+
+  # 進行役(1人ならhostsを1つに)
+  hosts:
+    - id: main
+      name: "ハル"
+      role: "メインMC。ニュースを紹介する"
+      voice: voice_a          # tts.voices のキー
+    - id: sub
+      name: "ナツ"
+      role: "聞き役。素朴な疑問を挟んで解説を引き出す"
+      voice: voice_b
+
+  # 番組構成(上から順に放送。enabled / minutes で自由に調整)
+  segments:
+    - id: opening
+      enabled: true
+      minutes: 0.5
+      description: "日付・曜日のあいさつと今日のラインナップ"
+
+    - id: headlines
+      enabled: true
+      minutes: 2
+      max_items: 5
+      description: "今日の主要ニュースを1本20秒程度でざっと紹介"
+
+    - id: deep_dive
+      enabled: true
+      minutes: 6
+      max_items: 2
+      description: "スコア上位ニュースを掘り下げ。背景・なぜ重要か・今後どうなりそうか"
+
+    - id: work_hint
+      enabled: true
+      minutes: 3
+      max_items: 1
+      description: "今日のニュースを仕事や副業でどう使えるか、具体的な活用アイデアを1つ"
+      focus_from: interests.personal_context
+
+    - id: term_of_the_day
+      enabled: true
+      minutes: 1.5
+      description: "今日のニュースに出てきたAI用語を1つ、たとえ話で解説"
+
+    - id: closing
+      enabled: true
+      minutes: 0.5
+      description: "今日のまとめ一言と、運転に気をつけてのあいさつ"
+
+# ------------------------------------------------------------
+# 3. 興味分野(★ここを一番よく編集する想定)
+# ------------------------------------------------------------
+interests:
+  # 自分の状況。台本で「あなたにとっての意味」を語る時に使う
+  personal_context:
+    - "住宅会社で積算を担当している"
+    - "Excel業務の自動化やAI活用に関心がある"
+    - "AIを使った副業を検討している"
+
+  # weight: 0〜10(0で無効、10が最優先)
+  topics:
+    - id: genai_tools
+      label: "生成AIツール・新サービス"
+      weight: 9
+      keywords: [ChatGPT, Claude, Gemini, Copilot, 生成AI, LLM, エージェント]
+
+    - id: work_automation
+      label: "業務効率化・Excel/事務の自動化"
+      weight: 8
+      keywords: [Excel, 自動化, RPA, 業務効率, Copilot, スプレッドシート]
+
+    - id: construction_ai
+      label: "建設・住宅業界のAI/DX"
+      weight: 7
+      keywords: [建設DX, 住宅, BIM, 積算, 施工管理, 不動産テック]
+
+    - id: side_business
+      label: "AIを使った副業・個人ビジネス"
+      weight: 6
+      keywords: [副業, フリーランス, 個人開発, ココナラ, ノーコード]
+
+    - id: big_tech
+      label: "大手AI企業の動向・業界ニュース"
+      weight: 5
+      keywords: [OpenAI, Anthropic, Google, Microsoft, NVIDIA, Meta]
+
+    - id: research
+      label: "AI研究・論文"
+      weight: 2
+      keywords: [論文, arXiv, ベンチマーク, 研究]
+
+    - id: policy
+      label: "AI規制・法律・著作権"
+      weight: 3
+      keywords: [規制, 法案, 著作権, ガイドライン, AI法]
+
+  # 期間限定で強化したい話題(until を過ぎたら自動で無効)
+  temporary_boosts:
+    - keywords: [資格, 建築士, 施工管理]
+      add_weight: 3
+      until: 2027-03-31
+      note: "資格勉強中はAI×学習の話題を増やす"
+
+  # 聞きたくない話題(含まれる記事は除外)
+  mute_keywords: [仮想通貨, 暗号資産, 芸能]
+
+# ------------------------------------------------------------
+# 4. ニュースソース
+#    ※2026-12-09 に enabled の5本すべて取得できることを確認済み
+# ------------------------------------------------------------
+sources:
+  - id: itmedia_aiplus
+    name: "ITmedia AI+"
+    type: rss
+    url: "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml"
+    language: ja
+    weight: 1.2
+    enabled: true
+
+  - id: publickey
+    name: "Publickey"
+    type: rss
+    url: "https://www.publickey1.jp/atom.xml"
+    language: ja
+    weight: 1.0
+    enabled: true
+
+  - id: openai_news
+    name: "OpenAI News"
+    type: rss
+    url: "https://openai.com/news/rss.xml"
+    language: en
+    weight: 1.0
+    enabled: true
+
+  - id: google_ai_blog
+    name: "Google AI Blog"
+    type: rss
+    url: "https://blog.google/technology/ai/rss/"
+    language: en
+    weight: 0.9
+    enabled: true
+
+  - id: hackernews_ai
+    name: "Hacker News (AI関連)"
+    type: rss
+    url: "https://hnrss.org/newest?q=AI+OR+LLM&points=100"
+    language: en
+    weight: 0.7
+    enabled: true
+
+  - id: arxiv_cs_ai
+    name: "arXiv cs.AI"
+    type: rss
+    url: "https://export.arxiv.org/rss/cs.AI"
+    language: en
+    weight: 0.3
+    enabled: false            # 研究に興味が出たら true に
+
+  # 追加例(Web検索APIを使う場合) ※未実装。使う時は検索APIを決めてから
+  - id: web_search_jp
+    name: "Web検索(日本語)"
+    type: search
+    queries: ["生成AI 最新", "建設 AI 活用", "Excel AI 自動化"]
+    max_results_per_query: 5
+    weight: 0.8
+    enabled: false
+
+# ------------------------------------------------------------
+# 5. 記事の選び方
+# ------------------------------------------------------------
+selection:
+  lookback_hours: 26          # 前日朝〜今朝のニュース
+  monday_lookback_hours: 74   # 月曜は週末分もまとめる
+  max_candidates: 40          # LLMに渡す候補数の上限
+  dedupe:
+    enabled: true
+    similarity_threshold: 0.8 # 同じ話題の別記事をまとめる
+  avoid_repeat_days: 3        # 直近3日で扱った話題は続報のみ
+  scoring:
+    # 最終スコア = topic_weight × source_weight × 下記の補正
+    freshness: 0.3
+    importance_by_llm: 0.5    # LLMに「業界的な重要度」を0〜1で判定させる
+    personal_relevance: 0.2   # personal_context との関連度
+  min_score: 0.35
+  diversity:
+    max_items_per_topic: 2    # 同じ分野ばかりにならないように
+    max_items_per_source: 3
+
+# ------------------------------------------------------------
+# 6. 台本生成(LLM)
+# ------------------------------------------------------------
+script:
+  provider: anthropic         # 現在は anthropic のみ実装
+  model: claude-sonnet-5-5
+  temperature: 0.7            # ※Sonnet 5.5 は既定値以外を受け付けないため、APIには送らない(参考値)
+  max_output_tokens: 16000    # 8000だと思考分で台本が途中で切れる恐れがあるため増量
+  format: dialogue            # dialogue(掛け合い) / monologue(1人語り)
+  summarize_foreign_articles: true   # 英語記事は日本語で要約して紹介
+  fact_check:
+    enabled: true             # 台本と元記事を突き合わせて誤りを修正する2パス目
+  extra_instructions: |
+    朝の運転中に聞く番組です。聞き流しても内容が頭に残るよう、
+    各ニュースの最後に「ひとことで言うと〜」とまとめを入れてください。
+  # 読み方辞書(TTSの誤読対策も兼ねる)
+  glossary:
+    LLM: "エルエルエム"
+    ChatGPT: "チャットジーピーティー"
+    Claude: "クロード"
+    Gemini: "ジェミニ"
+    OpenAI: "オープンエーアイ"
+    Anthropic: "アンソロピック"
+    NVIDIA: "エヌビディア"
+    GPU: "ジーピーユー"
+    BIM: "ビム"
+    DX: "ディーエックス"
+  save_script_text: true      # 台本テキストも保存(後で読み返せる)
+
+# ------------------------------------------------------------
+# 7. 音声合成(TTS)
+# ------------------------------------------------------------
+tts:
+  engine: voicevox            # 現在は voicevox のみ実装
+  voicevox_url: "http://localhost:50021"
+  voices:
+    voice_a:
+      speaker: "ずんだもん"     # 話者名(スタイルは「ノーマル」)。"ずんだもん/あまあま" のようにスタイル指定も可
+      speed: 1.1
+      pitch: 0.0
+    voice_b:
+      speaker: "四国めたん"
+      speed: 1.05
+      pitch: 0.0
+  pause_between_lines_ms: 300
+  pause_between_news_ms: 900
+  audio:
+    bgm:
+      enabled: true           # ファイルが無ければ自動でスキップ
+      file: assets/bgm_morning.mp3
+      volume_db: -24          # 車の走行音に負けないよう声とBGMの差は大きめ
+    jingles:                  # 同梱の簡易チャイム(scripts/make_assets.sh で生成)。好きな音源に差し替え可
+      opening: assets/jingle_open.mp3
+      segment_change: assets/chime.mp3
+      closing: assets/jingle_close.mp3
+    loudness_lufs: -16        # 車内向けにやや大きめに正規化
+
+# ------------------------------------------------------------
+# 8. 出力
+# ------------------------------------------------------------
+output:
+  dir: output/
+  filename: "{date}_ai-radio.mp3"   # 例: 2026-12-10_ai-radio.mp3
+  format: mp3
+  bitrate_kbps: 96            # 声中心なので96kbpsで十分
+  chapters: true              # セグメントごとにチャプター(対応アプリで頭出し可)
+  show_notes: true            # 紹介した記事のリンク集を概要欄に入れる
+  keep_days: 14               # 古いエピソードは自動削除
+
+# ------------------------------------------------------------
+# 9. スマホへの配信
+# ------------------------------------------------------------
+delivery:
+  method: private_podcast     # 現在は private_podcast のみ実装
+  private_podcast:
+    feed_title: "おはようAIラジオ"
+    feed_url_path: feed.xml
+    hosting: github_pages     # 現在は github_pages のみ実装
+    base_url: ""              # 例: https://<ユーザー名>.github.io/morning-ai-radio  (空なら環境変数 FEED_BASE_URL)
+    unlisted: true            # 検索に載せない(個人用)
+  cloud_folder:
+    provider: google_drive
+    folder: "AIラジオ"
+  notify:
+    enabled: false
+    channel: line
+
+# ------------------------------------------------------------
+# 10. 実行スケジュール
+#     ※実際の起動時刻は .github/workflows/daily.yml の cron(UTC)で決まる
+# ------------------------------------------------------------
+schedule:
+  runner: github_actions
+  cron: "30 5 * * 1-5"        # 平日 5:30 に生成(timezone基準)
+  ready_by: "06:30"           # この時刻までに配信完了していなければ通知(未実装:Actionsの失敗メールで代用)
+  skip_jp_holidays: true
+  retry:
+    max_attempts: 2
+    interval_min: 10
+
+# ------------------------------------------------------------
+# 11. プロファイル(曜日・気分で上の設定を部分的に上書き)
+#     ここに書いたキーだけが置き換わる
+# ------------------------------------------------------------
+profiles:
+  weekday:
+    days: [tue, wed, thu]
+    overrides: {}
+
+  monday:
+    days: [mon]
+    overrides:
+      program.segments.headlines.max_items: 7
+      program.segments.term_of_the_day.enabled: false
+
+  friday:
+    days: [fri]
+    overrides:
+      program.segments.deep_dive.minutes: 4
+      program.extra_segments:
+        - id: weekly_recap
+          minutes: 2
+          description: "今週のAIニュースTOP3を振り返り"
+
+  short:
+    overrides:
+      program.target_duration_min: 7
+      program.segments.deep_dive.max_items: 1
+      program.segments.work_hint.enabled: false
+
+# ------------------------------------------------------------
+# 12. フィードバック(興味の自動チューニング・任意)
+# ------------------------------------------------------------
+feedback:
+  enabled: false
+  file: data/feedback.csv
+  auto_adjust:
+    step: 0.5
+    min_weight: 0
+    max_weight: 10
+    apply_to_yaml: false
