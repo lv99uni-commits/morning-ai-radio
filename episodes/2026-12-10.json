@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-10",
+ "title": "12月10日(木)のおはようAIラジオ",
+ "file": "2026-12-10_ai-radio.mp3",
+ "bytes": 12718965,
+ "duration_sec": 1059,
+ "published": "2026-12-10T05:30:00+09:00",
+ "articles": [
+  {
+   "title": "AI生成UIだとバレる“臭い”8パターン 同じ見た目になる3つの原因と消し方",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news016.html",
+   "source_name": "ITmedia AI+"
+  },
+  {
+   "title": "すぐに使える「生成AI社内規定」ひな型を無料公開 AIエージェントを管理できるExcel台帳も",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news031.html",
+   "source_name": "ITmedia AI+"
+  },
+  {
+   "title": "API料金は「最大80倍」の差 ChatGPT、Gemini、Claudeの各モデルをどう使い分ける？",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/09/2000003831/",
+   "source_name": "ITmedia AI+"
+  },
+  {
+   "title": "「.NET Framework」に“緊急”の脆弱性、Windowsの更新を OpenAIのAIで発見、対策にもAI活用",
+   "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003868/",
+   "source_name": "ITmedia AI+"
+  },
+  {
+   "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+   "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+   "source_name": "OpenAI News"
+  }
+ ]
+}

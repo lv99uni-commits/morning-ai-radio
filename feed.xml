@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel>
+  <title>おはようAIラジオ</title>
+  <link>https://lv99uni-commits.github.io/morning-ai-radio/</link>
+  <language>ja</language>
+  <description>毎朝のAIニュースを通勤時間に。個人用の自動生成番組です。</description>
+  <itunes:author>AIラジオ</itunes:author>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:category text="Technology"/>
+  <itunes:block>Yes</itunes:block>
+  <item>
+    <title>12月11日(金)のおはようAIラジオ</title>
+    <guid isPermaLink="false">2026-12-11</guid>
+    <pubDate>Fri, 11 Dec 2026 05:30:00 +0900</pubDate>
+    <enclosure url="https://lv99uni-commits.github.io/morning-ai-radio/episodes/2026-12-11_ai-radio.mp3" length="10176785" type="audio/mpeg"/>
+    <itunes:duration>847</itunes:duration>
+    <description><![CDATA[<p>今日紹介したニュース</p><ul><li><a href="https://www.itmedia.co.jp/news/article/2612/10/2000003888/">Google、企業向け「Geminiエージェント」を日本含む世界で本格展開 AI社員「minis」も</a>(ITmedia AI+)</li><li><a href="https://www.itmedia.co.jp/aiplus/article/2612/10/2000003892/">マルチエージェントツール「Gemini agent」と「minis」がGoogle Workspaceに 法人向け各プランに順次展開</a>(ITmedia AI+)</li><li><a href="https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news043.html">【本当にあった怖AI話】レビューAIが「架空の脆弱性」を捏造、危険な対処策まで推奨――6つの防止プラクティス</a>(ITmedia AI+)</li><li><a href="https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/">New updates to SynthID Detector</a>(Google AI Blog)</li><li><a href="https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/">Search Live adds new visual responses for your voice conversations.</a>(Google AI Blog)</li></ul>]]></description>
+  </item>
+  <item>
+    <title>12月10日(木)のおはようAIラジオ</title>
+    <guid isPermaLink="false">2026-12-10</guid>
+    <pubDate>Thu, 10 Dec 2026 05:30:00 +0900</pubDate>
+    <enclosure url="https://lv99uni-commits.github.io/morning-ai-radio/episodes/2026-12-10_ai-radio.mp3" length="12718965" type="audio/mpeg"/>
+    <itunes:duration>1059</itunes:duration>
+    <description><![CDATA[<p>今日紹介したニュース</p><ul><li><a href="https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news016.html">AI生成UIだとバレる“臭い”8パターン 同じ見た目になる3つの原因と消し方</a>(ITmedia AI+)</li><li><a href="https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news031.html">すぐに使える「生成AI社内規定」ひな型を無料公開 AIエージェントを管理できるExcel台帳も</a>(ITmedia AI+)</li><li><a href="https://kn.itmedia.co.jp/kn/article/2612/09/2000003831/">API料金は「最大80倍」の差 ChatGPT、Gemini、Claudeの各モデルをどう使い分ける？</a>(ITmedia AI+)</li><li><a href="https://www.itmedia.co.jp/news/article/2612/09/2000003868/">「.NET Framework」に“緊急”の脆弱性、Windowsの更新を OpenAIのAIで発見、対策にもAI活用</a>(ITmedia AI+)</li><li><a href="https://openai.com/index/mazda-openai-automotive-design-astra">How Mazda and OpenAI are rethinking automotive design with Astra</a>(OpenAI News)</li></ul>]]></description>
+  </item>
+  <item>
+    <title>12月9日(水)のおはようAIラジオ</title>
+    <guid isPermaLink="false">2026-12-09</guid>
+    <pubDate>Wed, 09 Dec 2026 05:30:00 +0900</pubDate>
+    <enclosure url="https://lv99uni-commits.github.io/morning-ai-radio/episodes/2026-12-09_ai-radio.mp3" length="4945889" type="audio/mpeg"/>
+    <itunes:duration>412</itunes:duration>
+    <description><![CDATA[<p>今日紹介したニュース</p><ul><li><a href="https://www.itmedia.co.jp/news/article/2612/09/2000003851/">Google、画像生成AI「Nano Banana 3」発表 無料ユーザーも利用可能</a>(ITmedia AI+)</li><li><a href="https://www.itmedia.co.jp/aiplus/article/2612/09/2000003857/">“ChatGPT専用メアド”取得可能に 「dots」が送受信を代理 有料ユーザー向け</a>(ITmedia AI+)</li><li><a href="https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news037.html">ドライブスルー注文の8割以上を“人の介入なし”で処理――飲食チェーンの「AI活用事例32選」</a>(ITmedia AI+)</li></ul>]]></description>
+  </item>
+</channel>
+</rss>

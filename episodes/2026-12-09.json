@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-09",
+ "title": "12月9日(水)のおはようAIラジオ",
+ "file": "2026-12-09_ai-radio.mp3",
+ "bytes": 4945889,
+ "duration_sec": 412,
+ "published": "2026-12-09T05:30:00+09:00",
+ "articles": [
+  {
+   "title": "Google、画像生成AI「Nano Banana 3」発表 無料ユーザーも利用可能",
+   "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003851/",
+   "source_name": "ITmedia AI+"
+  },
+  {
+   "title": "“ChatGPT専用メアド”取得可能に 「dots」が送受信を代理 有料ユーザー向け",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003857/",
+   "source_name": "ITmedia AI+"
+  },
+  {
+   "title": "ドライブスルー注文の8割以上を“人の介入なし”で処理――飲食チェーンの「AI活用事例32選」",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news037.html",
+   "source_name": "ITmedia AI+"
+  }
+ ]
+}
