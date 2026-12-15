@@ -123,5 +123,30 @@
   "date": "2026-12-15",
   "title": "AWS、Azure、Google Cloudが相次いでNATO（北大西洋条約機構）の機密情報を扱える認証獲得",
   "url": "https://www.publickey1.jp/blog/26/awsazuregoogle_cloudnato.html"
+ },
+ {
+  "date": "2026-12-16",
+  "title": "「APIがない既存システム」でもAIが操作可能に――RPAともCUAとも違う新手法",
+  "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news031.html"
+ },
+ {
+  "date": "2026-12-16",
+  "title": "Google、Muse対抗「Geminiエージェント」無料公開 日本はまだ 既存の「Tasks」と違いは",
+  "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004031/"
+ },
+ {
+  "date": "2026-12-16",
+  "title": "OpenAI、国家サイバー統括室とセキュリティで協力 AIの悪用動向やゼロデイ脆弱性を共有",
+  "url": "https://www.itmedia.co.jp/aiplus/article/2612/16/2000004059/"
+ },
+ {
+  "date": "2026-12-16",
+  "title": "OpenAI、ChatGPTの「Chat」と「Work」を統合 タブ切り替え不要に、利用枠も変更",
+  "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004027/"
+ },
+ {
+  "date": "2026-12-16",
+  "title": "Dynamic Weird Machine Programming",
+  "url": "https://openai.com/index/dynamic-weird-machine-programming"
  }
 ]
