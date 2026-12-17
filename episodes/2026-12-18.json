@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-18",
+ "title": "12月18日(金)のおはようAIラジオ",
+ "file": "2026-12-18_ai-radio.mp3",
+ "bytes": 11809963,
+ "duration_sec": 984,
+ "published": "2026-12-18T05:30:00+09:00",
+ "articles": [
+  {
+   "title": "「Claude for Outlook」正式提供 Excel、PowerPoint、Wordと出そろう",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/17/2000004108/",
+   "source_name": "ITmedia AI+"
+  },
+  {
+   "title": "Meta、「Muse Video 2」「Muse Image 2」公開 音声付き動画を最大30秒生成、長編動画の制作にも対応",
+   "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004107/",
+   "source_name": "ITmedia AI+"
+  },
+  {
+   "title": "Google、「Gemini Live Duplex 1」発表 話しながら聞き、見て反応する全二重AIモデル",
+   "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004104/",
+   "source_name": "ITmedia AI+"
+  },
+  {
+   "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+   "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+   "source_name": "Google AI Blog"
+  },
+  {
+   "title": "DeNA「AIにオールイン」してどうなった？ 消えた職種の壁、それでも残るのは……【デザイン責任者に聞く】",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/17/news009.html",
+   "source_name": "ITmedia AI+"
+  }
+ ]
+}

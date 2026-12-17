@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-16",
+ "title": "12月16日(水)のおはようAIラジオ",
+ "file": "2026-12-16_ai-radio.mp3",
+ "bytes": 11340015,
+ "duration_sec": 944,
+ "published": "2026-12-16T05:30:00+09:00",
+ "articles": [
+  {
+   "title": "「APIがない既存システム」でもAIが操作可能に――RPAともCUAとも違う新手法",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news031.html",
+   "source_name": "ITmedia AI+"
+  },
+  {
+   "title": "Google、Muse対抗「Geminiエージェント」無料公開 日本はまだ 既存の「Tasks」と違いは",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004031/",
+   "source_name": "ITmedia AI+"
+  },
+  {
+   "title": "OpenAI、国家サイバー統括室とセキュリティで協力 AIの悪用動向やゼロデイ脆弱性を共有",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/16/2000004059/",
+   "source_name": "ITmedia AI+"
+  },
+  {
+   "title": "OpenAI、ChatGPTの「Chat」と「Work」を統合 タブ切り替え不要に、利用枠も変更",
+   "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004027/",
+   "source_name": "ITmedia AI+"
+  },
+  {
+   "title": "Dynamic Weird Machine Programming",
+   "url": "https://openai.com/index/dynamic-weird-machine-programming",
+   "source_name": "OpenAI News"
+  }
+ ]
+}
