@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-24",
+ "title": "12月24日(木)のおはようAIラジオ",
+ "file": "2026-12-24_ai-radio.mp3",
+ "bytes": 12165378,
+ "duration_sec": 1013,
+ "published": "2026-12-24T05:30:00+09:00",
+ "articles": [
+  {
+   "title": "個人向けAI「Muse」、日本でビジネス利用も開拓へ freeeなど7社と連携",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004339/",
+   "source_name": "ITmedia AI+"
+  },
+  {
+   "title": "個人向けAI「Muse」、日本では何に使われている？ 上位3つの用途は",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004342/",
+   "source_name": "ITmedia AI+"
+  },
+  {
+   "title": "国内企業で生成AIを全社的に活用しているのは全体の30％、一部の部署での活用は40％。矢野経済研究所",
+   "url": "https://www.publickey1.jp/blog/26/ai3040.html",
+   "source_name": "Publickey"
+  },
+  {
+   "title": "METR、AnthropicのAI監視体制を独立評価 AIが開発を妨害する恐れ",
+   "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004323/",
+   "source_name": "ITmedia AI+"
+  },
+  {
+   "title": "Anthropic、AIの自己改善への“速度制限”を試行 新モデルを14日間、能力向上研究に使わず",
+   "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004317/",
+   "source_name": "ITmedia AI+"
+  }
+ ]
+}

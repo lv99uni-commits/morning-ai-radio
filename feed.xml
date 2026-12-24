@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel>
+  <title>おはようAIラジオ</title>
+  <link>https://lv99uni-commits.github.io/morning-ai-radio/</link>
+  <language>ja</language>
+  <description>毎朝のAIニュースを通勤時間に。個人用の自動生成番組です。</description>
+  <itunes:author>AIラジオ</itunes:author>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:category text="Technology"/>
+  <itunes:block>Yes</itunes:block>
+  <item>
+    <title>12月25日(金)のおはようAIラジオ</title>
+    <guid isPermaLink="false">2026-12-25</guid>
+    <pubDate>Fri, 25 Dec 2026 05:30:00 +0900</pubDate>
+    <enclosure url="https://lv99uni-commits.github.io/morning-ai-radio/episodes/2026-12-25_ai-radio.mp3" length="13862247" type="audio/mpeg"/>
+    <itunes:duration>1155</itunes:duration>
+    <description><![CDATA[<p>今日紹介したニュース</p><ul><li><a href="https://www.itmedia.co.jp/aiplus/article/2612/24/2000004363/">Claude Code開発者「今の私の使い方」12選を紹介 「1年前から大きく変わった」</a>(ITmedia AI+)</li><li><a href="https://kn.itmedia.co.jp/kn/article/2612/24/2000004347/">日経225で「AIエージェント」本番運用はわずか18社 「AIチャット」止まりの実態が浮き彫りに</a>(ITmedia AI+)</li><li><a href="https://www.itmedia.co.jp/news/article/2612/24/2000004362/">Cloudflare、AIサイバー攻撃の急増を報告 インシデント対応の依頼は12月に入り3000％増</a>(ITmedia AI+)</li><li><a href="https://www.itmedia.co.jp/news/article/2612/24/2000004364/">サム・アルトマンCEO、AIの「賢さ」に上限を設ける連邦機関の新設を提案</a>(ITmedia AI+)</li><li><a href="https://www.itmedia.co.jp/aiplus/article/2612/24/2000004370/">OpenAIの限定公開モデル「Ada」、コーディング性能向上で高度な動画制作まで 作例が続々</a>(ITmedia AI+)</li></ul>]]></description>
+  </item>
+  <item>
+    <title>12月24日(木)のおはようAIラジオ</title>
+    <guid isPermaLink="false">2026-12-24</guid>
+    <pubDate>Thu, 24 Dec 2026 05:30:00 +0900</pubDate>
+    <enclosure url="https://lv99uni-commits.github.io/morning-ai-radio/episodes/2026-12-24_ai-radio.mp3" length="12165378" type="audio/mpeg"/>
+    <itunes:duration>1013</itunes:duration>
+    <description><![CDATA[<p>今日紹介したニュース</p><ul><li><a href="https://www.itmedia.co.jp/aiplus/article/2612/23/2000004339/">個人向けAI「Muse」、日本でビジネス利用も開拓へ freeeなど7社と連携</a>(ITmedia AI+)</li><li><a href="https://www.itmedia.co.jp/aiplus/article/2612/23/2000004342/">個人向けAI「Muse」、日本では何に使われている？ 上位3つの用途は</a>(ITmedia AI+)</li><li><a href="https://www.publickey1.jp/blog/26/ai3040.html">国内企業で生成AIを全社的に活用しているのは全体の30％、一部の部署での活用は40％。矢野経済研究所</a>(Publickey)</li><li><a href="https://www.itmedia.co.jp/news/article/2612/23/2000004323/">METR、AnthropicのAI監視体制を独立評価 AIが開発を妨害する恐れ</a>(ITmedia AI+)</li><li><a href="https://www.itmedia.co.jp/news/article/2612/23/2000004317/">Anthropic、AIの自己改善への“速度制限”を試行 新モデルを14日間、能力向上研究に使わず</a>(ITmedia AI+)</li></ul>]]></description>
+  </item>
+  <item>
+    <title>12月23日(水)のおはようAIラジオ</title>
+    <guid isPermaLink="false">2026-12-23</guid>
+    <pubDate>Wed, 23 Dec 2026 05:30:00 +0900</pubDate>
+    <enclosure url="https://lv99uni-commits.github.io/morning-ai-radio/episodes/2026-12-23_ai-radio.mp3" length="14192259" type="audio/mpeg"/>
+    <itunes:duration>1182</itunes:duration>
+    <description><![CDATA[<p>今日紹介したニュース</p><ul><li><a href="https://www.itmedia.co.jp/news/article/2612/22/2000004265/">Anthropic、「Claude Opus 5.6」と「Sonnet 5.6」を公開 価格は据え置き、年末年始は利用枠が2倍に</a>(ITmedia AI+)</li><li><a href="https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news043.html">「Claude Codeを使いこなす社内FDE」を育てるには？ 具体策をまとめた無料資料</a>(ITmedia AI+)</li><li><a href="https://www.itmedia.co.jp/news/article/2612/22/2000004032/">「全エンジニアにDGX Spark配布」から1年……費用対効果は？ 数千万投資の不動産テック企業に聞いた</a>(ITmedia AI+)</li><li><a href="https://www.itmedia.co.jp/enterprise/articles/2612/22/news031.html">大塚商会が「AI社員」にAIエージェントを組み込み メール処理1日100件超、通話分析も自動化</a>(ITmedia AI+)</li><li><a href="https://www.itmedia.co.jp/news/article/2612/22/2000004269/">OpenAI、新AIモデル「GPT-Ada」発表 半導体設計から宇宙物理学、3Dゲーム開発まで</a>(ITmedia AI+)</li></ul>]]></description>
+  </item>
+  <item>
+    <title>12月22日(火)のおはようAIラジオ</title>
+    <guid isPermaLink="false">2026-12-22</guid>
+    <pubDate>Tue, 22 Dec 2026 05:30:00 +0900</pubDate>
+    <enclosure url="https://lv99uni-commits.github.io/morning-ai-radio/episodes/2026-12-22_ai-radio.mp3" length="11519010" type="audio/mpeg"/>
+    <itunes:duration>959</itunes:duration>
+    <description><![CDATA[<p>今日紹介したニュース</p><ul><li><a href="https://www.itmedia.co.jp/news/article/2612/21/2000003799/">全社員の年収一律50万円アップ、Claude＆Copilotで実現 京都の旅館が実践する驚きのAI活用</a>(ITmedia AI+)</li><li><a href="https://www.itmedia.co.jp/news/article/2612/21/2000004217/">OpenAIの社内AIエージェントが作曲や詩作、仮想世界で「結婚式」も 独自の目標を追求し、稼働停止に</a>(ITmedia AI+)</li><li><a href="https://atmarkit.itmedia.co.jp/ait/articles/2612/21/news026.html">AIトークンを浪費しない「常時稼働」とは？ 無期限、無監視で動くエージェントを支える5つの基本構成要素</a>(ITmedia AI+)</li><li><a href="https://openai.com/index/voyager">Introducing OpenAI Voyager</a>(OpenAI News)</li><li><a href="https://www.itmedia.co.jp/aiplus/article/2612/21/2000004215/">Meta、ローカルで動作するAIモデル「Muse Glimmer 1.5」公開 動画入力にも対応</a>(ITmedia AI+)</li></ul>]]></description>
+  </item>
+  <item>
+    <title>12月21日(月)のおはようAIラジオ</title>
+    <guid isPermaLink="false">2026-12-21</guid>
+    <pubDate>Mon, 21 Dec 2026 05:30:00 +0900</pubDate>
+    <enclosure url="https://lv99uni-commits.github.io/morning-ai-radio/episodes/2026-12-21_ai-radio.mp3" length="11271925" type="audio/mpeg"/>
+    <itunes:duration>939</itunes:duration>
+    <description><![CDATA[<p>今日紹介したニュース</p><ul><li><a href="https://www.itmedia.co.jp/news/article/2612/19/2000004206/">OpenAI、「GPT-Live-1.2」発表 見る、聞く、話すを同時に処理 「dot」との音声通話にも採用</a>(ITmedia AI+)</li><li><a href="https://www.itmedia.co.jp/news/article/2612/20/2000004209/">Anthropic、「Claude」によるLLM研究を制限へ 「安全対策」を巡り競争阻害との批判も</a>(ITmedia AI+)</li><li><a href="https://www.itmedia.co.jp/news/article/2612/20/2000004210/">Google DeepMindのAI安全性研究責任者が退社 「AI版チェルノブイリ」を警告、開発の減速訴え</a>(ITmedia AI+)</li><li><a href="https://www.itmedia.co.jp/aiplus/article/2612/18/2000004186/">「GPT-6.3 Astra」がMicrosoft Copilotで利用可能に 従量課金で</a>(ITmedia AI+)</li><li><a href="https://www.anthropic.com/news/expanding-safeguards-ai-research">Expanding our safeguards on AI research</a>(Hacker News (AI関連))</li><li><a href="https://twitter.com/NeelNanda5/status/2134011578966216936">I resigned from Google today. I ran the AI interpretability team for 3 years</a>(Hacker News (AI関連))</li><li><a href="https://www.publickey1.jp/blog/26/state_of_java_script_2026ai.html">「State of Java Script 2026」発表。AIがコーディングする時代にフレームワークを選択する意味が薄れてきたのか？</a>(Publickey)</li></ul>]]></description>
+  </item>
+  <item>
+    <title>12月18日(金)のおはようAIラジオ</title>
+    <guid isPermaLink="false">2026-12-18</guid>
+    <pubDate>Fri, 18 Dec 2026 05:30:00 +0900</pubDate>
+    <enclosure url="https://lv99uni-commits.github.io/morning-ai-radio/episodes/2026-12-18_ai-radio.mp3" length="11809963" type="audio/mpeg"/>
+    <itunes:duration>984</itunes:duration>
+    <description><![CDATA[<p>今日紹介したニュース</p><ul><li><a href="https://www.itmedia.co.jp/aiplus/article/2612/17/2000004108/">「Claude for Outlook」正式提供 Excel、PowerPoint、Wordと出そろう</a>(ITmedia AI+)</li><li><a href="https://www.itmedia.co.jp/news/article/2612/17/2000004107/">Meta、「Muse Video 2」「Muse Image 2」公開 音声付き動画を最大30秒生成、長編動画の制作にも対応</a>(ITmedia AI+)</li><li><a href="https://www.itmedia.co.jp/news/article/2612/17/2000004104/">Google、「Gemini Live Duplex 1」発表 話しながら聞き、見て反応する全二重AIモデル</a>(ITmedia AI+)</li><li><a href="https://blog.google/products-and-platforms/products/search/google-finance-ios-app/">Try the new Google Finance app on iOS for real-time market data and instant insights.</a>(Google AI Blog)</li><li><a href="https://www.itmedia.co.jp/business/articles/2612/17/news009.html">DeNA「AIにオールイン」してどうなった？ 消えた職種の壁、それでも残るのは……【デザイン責任者に聞く】</a>(ITmedia AI+)</li></ul>]]></description>
+  </item>
+  <item>
+    <title>12月16日(水)のおはようAIラジオ</title>
+    <guid isPermaLink="false">2026-12-16</guid>
+    <pubDate>Wed, 16 Dec 2026 05:30:00 +0900</pubDate>
+    <enclosure url="https://lv99uni-commits.github.io/morning-ai-radio/episodes/2026-12-16_ai-radio.mp3" length="11340015" type="audio/mpeg"/>
+    <itunes:duration>944</itunes:duration>
+    <description><![CDATA[<p>今日紹介したニュース</p><ul><li><a href="https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news031.html">「APIがない既存システム」でもAIが操作可能に――RPAともCUAとも違う新手法</a>(ITmedia AI+)</li><li><a href="https://www.itmedia.co.jp/aiplus/article/2612/15/2000004031/">Google、Muse対抗「Geminiエージェント」無料公開 日本はまだ 既存の「Tasks」と違いは</a>(ITmedia AI+)</li><li><a href="https://www.itmedia.co.jp/aiplus/article/2612/16/2000004059/">OpenAI、国家サイバー統括室とセキュリティで協力 AIの悪用動向やゼロデイ脆弱性を共有</a>(ITmedia AI+)</li><li><a href="https://www.itmedia.co.jp/news/article/2612/15/2000004027/">OpenAI、ChatGPTの「Chat」と「Work」を統合 タブ切り替え不要に、利用枠も変更</a>(ITmedia AI+)</li><li><a href="https://openai.com/index/dynamic-weird-machine-programming">Dynamic Weird Machine Programming</a>(OpenAI News)</li></ul>]]></description>
+  </item>
+  <item>
+    <title>12月15日(火)のおはようAIラジオ</title>
+    <guid isPermaLink="false">2026-12-15</guid>
+    <pubDate>Tue, 15 Dec 2026 05:30:00 +0900</pubDate>
+    <enclosure url="https://lv99uni-commits.github.io/morning-ai-radio/episodes/2026-12-15_ai-radio.mp3" length="13789461" type="audio/mpeg"/>
+    <itunes:duration>1149</itunes:duration>
+    <description><![CDATA[<p>今日紹介したニュース</p><ul><li><a href="https://openai.com/index/meet-skydive">Meet Skydive</a>(OpenAI News)</li><li><a href="https://monoist.itmedia.co.jp/mn/articles/2612/14/news054.html">AIが性能を確かめながらCADを修正</a>(ITmedia AI+)</li><li><a href="https://www.itmedia.co.jp/news/article/2612/14/2000003992/">OpenAI、「リーマン予想」や「abc予想」の証明を主張 AIが生成した論文原稿12本を公開</a>(ITmedia AI+)</li><li><a href="https://www.itmedia.co.jp/news/article/2612/14/2000003950/">生成AIの影響が大きい職種、初任給が11%減……中途も 転職も減り、賃金交渉で企業側有利 米国雇用データ分析</a>(ITmedia AI+)</li><li><a href="https://www.publickey1.jp/blog/26/awsazuregoogle_cloudnato.html">AWS、Azure、Google Cloudが相次いでNATO（北大西洋条約機構）の機密情報を扱える認証獲得</a>(Publickey)</li></ul>]]></description>
+  </item>
+  <item>
+    <title>12月14日(月)のおはようAIラジオ</title>
+    <guid isPermaLink="false">2026-12-14</guid>
+    <pubDate>Mon, 14 Dec 2026 05:30:00 +0900</pubDate>
+    <enclosure url="https://lv99uni-commits.github.io/morning-ai-radio/episodes/2026-12-14_ai-radio.mp3" length="14769615" type="audio/mpeg"/>
+    <itunes:duration>1230</itunes:duration>
+    <description><![CDATA[<p>今日紹介したニュース</p><ul><li><a href="https://www.itmedia.co.jp/news/article/2612/12/2000003979/">OpenAI、「GPT-6.3 Astra」リリース 動画・音声を直接理解、同料金で6.2の約3倍使える</a>(ITmedia AI+)</li><li><a href="https://www.itmedia.co.jp/news/article/2612/13/2000003981/">Anthropic、AI研究自動化のリスク評価を引き上げ RSIによる能力急加速の論文も公開</a>(ITmedia AI+)</li><li><a href="https://www.itmedia.co.jp/news/article/2612/11/2000003939/">Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了 日本でも有料プランで利用可能に</a>(ITmedia AI+)</li><li><a href="https://www.itmedia.co.jp/aiplus/article/2612/11/2000003940/">MicrosoftのLLMがコーディング性能でフロンティアレベルに 「GPT-6.2 Astra並み」でコストは約10分の1</a>(ITmedia AI+)</li><li><a href="https://www.itmedia.co.jp/news/article/2612/11/2000003936/">TIME誌の2026年の「今年の人」はAnthropicのアモデイCEO AIの可能性と危険性を象徴</a>(ITmedia AI+)</li><li><a href="https://openai.com/index/introducing-gpt-6-3-astra">Introducing GPT‑6.3 Astra</a>(OpenAI News)</li><li><a href="https://www.itmedia.co.jp/aiplus/article/2612/11/2000003933/">現場は「もうクタクタ」 サイバー防御、AI時代にどう見直す？ OpenAIと国内IT大手が示す対策</a>(ITmedia AI+)</li></ul>]]></description>
+  </item>
+  <item>
+    <title>12月11日(金)のおはようAIラジオ</title>
+    <guid isPermaLink="false">2026-12-11</guid>
+    <pubDate>Fri, 11 Dec 2026 05:30:00 +0900</pubDate>
+    <enclosure url="https://lv99uni-commits.github.io/morning-ai-radio/episodes/2026-12-11_ai-radio.mp3" length="10176785" type="audio/mpeg"/>
+    <itunes:duration>847</itunes:duration>
+    <description><![CDATA[<p>今日紹介したニュース</p><ul><li><a href="https://www.itmedia.co.jp/news/article/2612/10/2000003888/">Google、企業向け「Geminiエージェント」を日本含む世界で本格展開 AI社員「minis」も</a>(ITmedia AI+)</li><li><a href="https://www.itmedia.co.jp/aiplus/article/2612/10/2000003892/">マルチエージェントツール「Gemini agent」と「minis」がGoogle Workspaceに 法人向け各プランに順次展開</a>(ITmedia AI+)</li><li><a href="https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news043.html">【本当にあった怖AI話】レビューAIが「架空の脆弱性」を捏造、危険な対処策まで推奨――6つの防止プラクティス</a>(ITmedia AI+)</li><li><a href="https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/">New updates to SynthID Detector</a>(Google AI Blog)</li><li><a href="https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/">Search Live adds new visual responses for your voice conversations.</a>(Google AI Blog)</li></ul>]]></description>
+  </item>
+</channel>
+</rss>

@@ -1,0 +1,45 @@
+{
+ "date": "2026-12-14",
+ "title": "12月14日(月)のおはようAIラジオ",
+ "file": "2026-12-14_ai-radio.mp3",
+ "bytes": 14769615,
+ "duration_sec": 1230,
+ "published": "2026-12-14T05:30:00+09:00",
+ "articles": [
+  {
+   "title": "OpenAI、「GPT-6.3 Astra」リリース 動画・音声を直接理解、同料金で6.2の約3倍使える",
+   "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
+   "source_name": "ITmedia AI+"
+  },
+  {
+   "title": "Anthropic、AI研究自動化のリスク評価を引き上げ RSIによる能力急加速の論文も公開",
+   "url": "https://www.itmedia.co.jp/news/article/2612/13/2000003981/",
+   "source_name": "ITmedia AI+"
+  },
+  {
+   "title": "Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了 日本でも有料プランで利用可能に",
+   "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003939/",
+   "source_name": "ITmedia AI+"
+  },
+  {
+   "title": "MicrosoftのLLMがコーディング性能でフロンティアレベルに 「GPT-6.2 Astra並み」でコストは約10分の1",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003940/",
+   "source_name": "ITmedia AI+"
+  },
+  {
+   "title": "TIME誌の2026年の「今年の人」はAnthropicのアモデイCEO AIの可能性と危険性を象徴",
+   "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003936/",
+   "source_name": "ITmedia AI+"
+  },
+  {
+   "title": "Introducing GPT‑6.3 Astra",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "source_name": "OpenAI News"
+  },
+  {
+   "title": "現場は「もうクタクタ」 サイバー防御、AI時代にどう見直す？ OpenAIと国内IT大手が示す対策",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003933/",
+   "source_name": "ITmedia AI+"
+  }
+ ]
+}

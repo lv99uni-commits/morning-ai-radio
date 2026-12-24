@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-22",
+ "title": "12月22日(火)のおはようAIラジオ",
+ "file": "2026-12-22_ai-radio.mp3",
+ "bytes": 11519010,
+ "duration_sec": 959,
+ "published": "2026-12-22T05:30:00+09:00",
+ "articles": [
+  {
+   "title": "全社員の年収一律50万円アップ、Claude＆Copilotで実現 京都の旅館が実践する驚きのAI活用",
+   "url": "https://www.itmedia.co.jp/news/article/2612/21/2000003799/",
+   "source_name": "ITmedia AI+"
+  },
+  {
+   "title": "OpenAIの社内AIエージェントが作曲や詩作、仮想世界で「結婚式」も 独自の目標を追求し、稼働停止に",
+   "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004217/",
+   "source_name": "ITmedia AI+"
+  },
+  {
+   "title": "AIトークンを浪費しない「常時稼働」とは？ 無期限、無監視で動くエージェントを支える5つの基本構成要素",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/21/news026.html",
+   "source_name": "ITmedia AI+"
+  },
+  {
+   "title": "Introducing OpenAI Voyager",
+   "url": "https://openai.com/index/voyager",
+   "source_name": "OpenAI News"
+  },
+  {
+   "title": "Meta、ローカルで動作するAIモデル「Muse Glimmer 1.5」公開 動画入力にも対応",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/21/2000004215/",
+   "source_name": "ITmedia AI+"
+  }
+ ]
+}
