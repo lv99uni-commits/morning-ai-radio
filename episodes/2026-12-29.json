@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-29",
+ "title": "12月29日(火)のおはようAIラジオ",
+ "file": "2026-12-29_ai-radio.mp3",
+ "bytes": 12504230,
+ "duration_sec": 1041,
+ "published": "2026-12-29T05:30:00+09:00",
+ "articles": [
+  {
+   "title": "「Claude 3D Builds」β版公開 自然言語で3D設計から動作検証まで",
+   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/28/news031.html",
+   "source_name": "ITmedia AI+"
+  },
+  {
+   "title": "AI主要3社が2026年に発表したモデルを振り返る 「Mythos発表」「Fable提供停止」「Gemini巻き返し」など話題の尽きない1年",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004429/",
+   "source_name": "ITmedia AI+"
+  },
+  {
+   "title": "九州電力、1.6万人が使うM365管理を自動化 作業時間を75％削減した手法は？",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/28/news030.html",
+   "source_name": "ITmedia AI+"
+  },
+  {
+   "title": "Claude Enterpriseのモデル設定が1月5日に自動変更、情シスが確認すべきAI更新まとめ",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004416/",
+   "source_name": "ITmedia AI+"
+  },
+  {
+   "title": "管理工数75％減 九州電力、Microsoft 365の“管理疲れ”にどう対処？",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004431/",
+   "source_name": "ITmedia AI+"
+  }
+ ]
+}

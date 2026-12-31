@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-25",
+ "title": "12月25日(金)のおはようAIラジオ",
+ "file": "2026-12-25_ai-radio.mp3",
+ "bytes": 13862247,
+ "duration_sec": 1155,
+ "published": "2026-12-25T05:30:00+09:00",
+ "articles": [
+  {
+   "title": "Claude Code開発者「今の私の使い方」12選を紹介 「1年前から大きく変わった」",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004363/",
+   "source_name": "ITmedia AI+"
+  },
+  {
+   "title": "日経225で「AIエージェント」本番運用はわずか18社 「AIチャット」止まりの実態が浮き彫りに",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/24/2000004347/",
+   "source_name": "ITmedia AI+"
+  },
+  {
+   "title": "Cloudflare、AIサイバー攻撃の急増を報告 インシデント対応の依頼は12月に入り3000％増",
+   "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004362/",
+   "source_name": "ITmedia AI+"
+  },
+  {
+   "title": "サム・アルトマンCEO、AIの「賢さ」に上限を設ける連邦機関の新設を提案",
+   "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004364/",
+   "source_name": "ITmedia AI+"
+  },
+  {
+   "title": "OpenAIの限定公開モデル「Ada」、コーディング性能向上で高度な動画制作まで 作例が続々",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004370/",
+   "source_name": "ITmedia AI+"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "date": "2026-12-28",
+ "title": "12月28日(月)のおはようAIラジオ",
+ "file": "2026-12-28_ai-radio.mp3",
+ "bytes": 15915034,
+ "duration_sec": 1326,
+ "published": "2026-12-28T05:30:00+09:00",
+ "articles": [
+  {
+   "title": "人間の「逐次承認」がボトルネックに？ AIエージェントの作業を毎回確認する企業でROIが伸びない理由",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html",
+   "source_name": "ITmedia AI+"
+  },
+  {
+   "title": "履歴書100通に1通「AIだけが読める文字」 20万件調査でわかった“就活ハック”の手口 米研究",
+   "url": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
+   "source_name": "ITmedia AI+"
+  },
+  {
+   "title": "電通が社内問い合わせをTeamsに一本化 約2.2万人の窓口をAI前提でどう再構築した？",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news035.html",
+   "source_name": "ITmedia AI+"
+  },
+  {
+   "title": "Claude APIの「課金トリック」 同じ単価なのに“請求4倍”のカラクリ：911th Lap",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/25/2000004372/",
+   "source_name": "ITmedia AI+"
+  },
+  {
+   "title": "日立・阿部副社長に聞くフィジカルAIの展望 20兆円市場と「暗黙知の継承」",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/27/news010.html",
+   "source_name": "ITmedia AI+"
+  },
+  {
+   "title": "富士通社長「フィジカルAIこそ日本の勝ち筋」 NVIDIAと挑む“脳”の開発",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/27/news009.html",
+   "source_name": "ITmedia AI+"
+  },
+  {
+   "title": "DeNAでさえ苦戦した 「AIで生まれた余力」、どう再配分するか問題を考える",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news018.html",
+   "source_name": "ITmedia AI+"
+  }
+ ]
+}

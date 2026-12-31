@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-30",
+ "title": "12月30日(水)のおはようAIラジオ",
+ "file": "2026-12-30_ai-radio.mp3",
+ "bytes": 12400165,
+ "duration_sec": 1033,
+ "published": "2026-12-30T05:30:00+09:00",
+ "articles": [
+  {
+   "title": "AIに200万円渡してネットショップを1年運営させてみた──Alibabaの研究者らがシミュレーション 資産14倍の例も",
+   "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004459/",
+   "source_name": "ITmedia AI+"
+  },
+  {
+   "title": "「Claude」アプリに未公表の端末情報収集モジュール Anthropicが削除・経緯説明",
+   "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/",
+   "source_name": "ITmedia AI+"
+  },
+  {
+   "title": "中堅・中小のAIエージェント活用、課題は「どう使うか」よりも「利用者が限られること」 1300社調査で判明",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/29/news008.html",
+   "source_name": "ITmedia AI+"
+  },
+  {
+   "title": "60 of our biggest announcements in 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+   "source_name": "Google AI Blog"
+  },
+  {
+   "title": "ダイキン「問い合わせ仕分け」に限界 年間4000件をオラクルのAIでどうさばく？",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/29/2000004436/",
+   "source_name": "ITmedia AI+"
+  }
+ ]
+}

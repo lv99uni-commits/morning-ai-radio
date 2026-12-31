@@ -1,0 +1,45 @@
+{
+ "date": "2026-12-21",
+ "title": "12月21日(月)のおはようAIラジオ",
+ "file": "2026-12-21_ai-radio.mp3",
+ "bytes": 11271925,
+ "duration_sec": 939,
+ "published": "2026-12-21T05:30:00+09:00",
+ "articles": [
+  {
+   "title": "OpenAI、「GPT-Live-1.2」発表 見る、聞く、話すを同時に処理 「dot」との音声通話にも採用",
+   "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004206/",
+   "source_name": "ITmedia AI+"
+  },
+  {
+   "title": "Anthropic、「Claude」によるLLM研究を制限へ 「安全対策」を巡り競争阻害との批判も",
+   "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004209/",
+   "source_name": "ITmedia AI+"
+  },
+  {
+   "title": "Google DeepMindのAI安全性研究責任者が退社 「AI版チェルノブイリ」を警告、開発の減速訴え",
+   "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/",
+   "source_name": "ITmedia AI+"
+  },
+  {
+   "title": "「GPT-6.3 Astra」がMicrosoft Copilotで利用可能に 従量課金で",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004186/",
+   "source_name": "ITmedia AI+"
+  },
+  {
+   "title": "Expanding our safeguards on AI research",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "source_name": "Hacker News (AI関連)"
+  },
+  {
+   "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+   "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+   "source_name": "Hacker News (AI関連)"
+  },
+  {
+   "title": "「State of Java Script 2026」発表。AIがコーディングする時代にフレームワークを選択する意味が薄れてきたのか？",
+   "url": "https://www.publickey1.jp/blog/26/state_of_java_script_2026ai.html",
+   "source_name": "Publickey"
+  }
+ ]
+}
